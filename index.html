@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Ben Cookie Adventure</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #faf6f0;
+      color: #343434;
+    }
+
+    header {
+      text-align: center;
+      padding: 45px 20px 30px;
+      background: #e9d9cd;
+    }
+
+    header h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin: 0 0 12px;
+      color: #59483e;
+    }
+
+    header p {
+      font-size: 17px;
+      margin: 0;
+      color: #6d5b50;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 750px;
+      margin: 30px auto;
+      padding: 0 20px;
+      line-height: 1.7;
+    }
+
+    .adventure {
+      max-width: 1250px;
+      margin: 0 auto;
+      padding: 10px 25px 40px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 850px;
+      border: none;
+      border-radius: 12px;
+      display: block;
+      background: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #e9d9cd;
+      color: #59483e;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      iframe {
+        height: 1100px;
+      }
+
+      .adventure {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🇬🇧 Big Ben Cookie Adventure 🍪</h1>
+    <p>A little London adventure, one stop at a time.</p>
+  </header>
+
+  <section class="intro">
+    <p>
+      Join me on a walk through London! Starting at Zedwell Hotel,
+      we'll visit the iconic Big Ben before finishing with a sweet
+      stop at Puffy Cookies. Press play and follow along!
+    </p>
+  </section>
+
+  <main class="adventure">
+    <iframe
+      src="https://observablehq.com/embed/e1756c27e188ab3f@73?cell=pageLayout"
+      title="Big Ben Cookie Adventure Interactive Map"
+      loading="lazy"
+      allow="fullscreen">
+    </iframe>
+  </main>
+
+  <footer>
+    Made with love in London ❤️
+  </footer>
+
+</body>
+</html>
